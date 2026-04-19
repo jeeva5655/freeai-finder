@@ -1,0 +1,620 @@
+{
+  "last_updated": "2026-04-15",
+  "currency": "USD",
+  "pricing_unit": "per 1M tokens",
+  "models": [
+    {
+      "id": "gpt-5.4",
+      "name": "GPT-5.4",
+      "provider": "OpenAI",
+      "provider_color": "#10a37f",
+      "tier": "flagship",
+      "pricing": { "input": 2.50, "output": 15.00 },
+      "context_window": 256000,
+      "max_output": 32768,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": false,
+      "free_access": [],
+      "strengths": ["Advanced Reasoning", "Code Generation", "Multimodal"],
+      "tags": ["Flagship", "Best for Code"],
+      "api_url": "https://platform.openai.com/docs/models",
+      "released": "2026-02"
+    },
+    {
+      "id": "gpt-5.4-mini",
+      "name": "GPT-5.4 Mini",
+      "provider": "OpenAI",
+      "provider_color": "#10a37f",
+      "tier": "budget",
+      "pricing": { "input": 0.75, "output": 4.50 },
+      "context_window": 256000,
+      "max_output": 32768,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": false,
+      "free_access": [
+        {
+          "method": "ChatGPT Free",
+          "details": "Limited daily messages on chatgpt.com",
+          "url": "https://chatgpt.com",
+          "type": "free_tier"
+        }
+      ],
+      "strengths": ["Fast", "Affordable", "Good Quality"],
+      "tags": ["Budget Pick", "Fast"],
+      "api_url": "https://platform.openai.com/docs/models",
+      "released": "2026-02"
+    },
+    {
+      "id": "gpt-4.1",
+      "name": "GPT-4.1",
+      "provider": "OpenAI",
+      "provider_color": "#10a37f",
+      "tier": "mid",
+      "pricing": { "input": 2.00, "output": 8.00 },
+      "context_window": 1048576,
+      "max_output": 32768,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": false,
+      "free_access": [
+        {
+          "method": "GitHub Copilot Student",
+          "details": "Available via auto-mode in GitHub Copilot Student plan",
+          "url": "https://education.github.com/pack",
+          "type": "student"
+        }
+      ],
+      "strengths": ["1M Context", "Balanced", "Reliable"],
+      "tags": ["Large Context", "Balanced"],
+      "api_url": "https://platform.openai.com/docs/models",
+      "released": "2025-04"
+    },
+    {
+      "id": "gpt-4.1-mini",
+      "name": "GPT-4.1 Mini",
+      "provider": "OpenAI",
+      "provider_color": "#10a37f",
+      "tier": "budget",
+      "pricing": { "input": 0.40, "output": 1.60 },
+      "context_window": 1048576,
+      "max_output": 32768,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": true,
+      "free_access": [
+        {
+          "method": "ChatGPT Free Tier",
+          "details": "Available in free ChatGPT with daily limits",
+          "url": "https://chatgpt.com",
+          "type": "free_tier"
+        },
+        {
+          "method": "GitHub Copilot Student",
+          "details": "Available in GitHub Copilot Student auto-mode",
+          "url": "https://education.github.com/pack",
+          "type": "student"
+        }
+      ],
+      "strengths": ["Very Cheap", "1M Context", "Fast"],
+      "tags": ["Budget Pick", "Best Value", "Fast"],
+      "api_url": "https://platform.openai.com/docs/models",
+      "released": "2025-04"
+    },
+    {
+      "id": "claude-opus-4.6",
+      "name": "Claude Opus 4.6",
+      "provider": "Anthropic",
+      "provider_color": "#d4a574",
+      "tier": "flagship",
+      "pricing": { "input": 5.00, "output": 25.00 },
+      "context_window": 200000,
+      "max_output": 32000,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": false,
+      "free_access": [
+        {
+          "method": "GitHub Copilot Pro",
+          "details": "Available with paid Copilot Pro (not student plan)",
+          "url": "https://github.com/features/copilot",
+          "type": "paid_tool"
+        },
+        {
+          "method": "Antigravity (Gemini Code Assist)",
+          "details": "Access via Antigravity IDE with supported plans",
+          "url": "https://cloud.google.com/gemini/docs/codeassist/overview",
+          "type": "tool"
+        }
+      ],
+      "strengths": ["Best Reasoning", "Longest Outputs", "Safety"],
+      "tags": ["Flagship", "Best Reasoning"],
+      "api_url": "https://docs.anthropic.com/en/docs/about-claude/models",
+      "released": "2026-03"
+    },
+    {
+      "id": "claude-sonnet-4.6",
+      "name": "Claude Sonnet 4.6",
+      "provider": "Anthropic",
+      "provider_color": "#d4a574",
+      "tier": "mid",
+      "pricing": { "input": 3.00, "output": 15.00 },
+      "context_window": 200000,
+      "max_output": 32000,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": false,
+      "free_access": [
+        {
+          "method": "Claude.ai Free",
+          "details": "Limited daily messages on claude.ai",
+          "url": "https://claude.ai",
+          "type": "free_tier"
+        },
+        {
+          "method": "GitHub Copilot Student",
+          "details": "May be available via auto-mode",
+          "url": "https://education.github.com/pack",
+          "type": "student"
+        }
+      ],
+      "strengths": ["Balanced", "Great Writing", "Code"],
+      "tags": ["Balanced", "Best for Writing"],
+      "api_url": "https://docs.anthropic.com/en/docs/about-claude/models",
+      "released": "2026-03"
+    },
+    {
+      "id": "claude-haiku-4.5",
+      "name": "Claude Haiku 4.5",
+      "provider": "Anthropic",
+      "provider_color": "#d4a574",
+      "tier": "budget",
+      "pricing": { "input": 1.00, "output": 5.00 },
+      "context_window": 200000,
+      "max_output": 16000,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": true,
+      "free_access": [
+        {
+          "method": "Claude.ai Free",
+          "details": "Default free model on claude.ai",
+          "url": "https://claude.ai",
+          "type": "free_tier"
+        },
+        {
+          "method": "GitHub Copilot Student",
+          "details": "Available via auto-mode in student plan",
+          "url": "https://education.github.com/pack",
+          "type": "student"
+        }
+      ],
+      "strengths": ["Fast", "Affordable", "Good Quality"],
+      "tags": ["Budget Pick", "Fast"],
+      "api_url": "https://docs.anthropic.com/en/docs/about-claude/models",
+      "released": "2025-10"
+    },
+    {
+      "id": "gemini-3.1-pro",
+      "name": "Gemini 3.1 Pro",
+      "provider": "Google",
+      "provider_color": "#4285f4",
+      "tier": "flagship",
+      "pricing": { "input": 2.00, "output": 12.00 },
+      "context_window": 2097152,
+      "max_output": 65536,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": false,
+      "free_access": [
+        {
+          "method": "Google AI Studio",
+          "details": "Free usage with rate limits via AI Studio",
+          "url": "https://aistudio.google.com",
+          "type": "free_tier"
+        },
+        {
+          "method": "Gemini Student Offer",
+          "details": "12 months free Gemini Advanced for verified students",
+          "url": "https://gemini.google/students",
+          "type": "student"
+        }
+      ],
+      "strengths": ["2M Context", "Multimodal", "Research"],
+      "tags": ["Largest Context", "Flagship", "Best for Research"],
+      "api_url": "https://ai.google.dev/gemini-api/docs/models",
+      "released": "2026-03"
+    },
+    {
+      "id": "gemini-3-flash",
+      "name": "Gemini 3 Flash",
+      "provider": "Google",
+      "provider_color": "#4285f4",
+      "tier": "mid",
+      "pricing": { "input": 0.50, "output": 3.00 },
+      "context_window": 1048576,
+      "max_output": 65536,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": true,
+      "free_access": [
+        {
+          "method": "Google AI Studio",
+          "details": "Generous free tier with rate limits",
+          "url": "https://aistudio.google.com",
+          "type": "free_tier"
+        },
+        {
+          "method": "Gemini App (Free)",
+          "details": "Available for free on gemini.google.com",
+          "url": "https://gemini.google.com",
+          "type": "free_tier"
+        },
+        {
+          "method": "Gemini Student Offer",
+          "details": "Enhanced access for verified students",
+          "url": "https://gemini.google/students",
+          "type": "student"
+        }
+      ],
+      "strengths": ["Very Fast", "Cheap", "1M Context", "Multimodal"],
+      "tags": ["Best Value", "Fast", "Free Available"],
+      "api_url": "https://ai.google.dev/gemini-api/docs/models",
+      "released": "2026-01"
+    },
+    {
+      "id": "gemini-3.1-flash-lite",
+      "name": "Gemini 3.1 Flash-Lite",
+      "provider": "Google",
+      "provider_color": "#4285f4",
+      "tier": "budget",
+      "pricing": { "input": 0.25, "output": 1.50 },
+      "context_window": 1048576,
+      "max_output": 32768,
+      "vision": true,
+      "function_calling": false,
+      "streaming": true,
+      "free_tier": true,
+      "free_access": [
+        {
+          "method": "Google AI Studio",
+          "details": "Free tier with rate limits",
+          "url": "https://aistudio.google.com",
+          "type": "free_tier"
+        }
+      ],
+      "strengths": ["Cheapest", "Ultra Fast", "Efficient"],
+      "tags": ["Cheapest", "Budget Pick", "Ultra Fast"],
+      "api_url": "https://ai.google.dev/gemini-api/docs/models",
+      "released": "2026-03"
+    },
+    {
+      "id": "llama-4-maverick",
+      "name": "Llama 4 Maverick",
+      "provider": "Meta",
+      "provider_color": "#0084ff",
+      "tier": "flagship",
+      "pricing": { "input": 0.00, "output": 0.00 },
+      "context_window": 1048576,
+      "max_output": 32768,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": true,
+      "free_access": [
+        {
+          "method": "Open Source (Self-Host)",
+          "details": "Completely free to download and run — open-weight model",
+          "url": "https://llama.meta.com",
+          "type": "open_source"
+        },
+        {
+          "method": "Meta AI",
+          "details": "Free to use on meta.ai",
+          "url": "https://meta.ai",
+          "type": "free_tier"
+        },
+        {
+          "method": "Groq (Free Tier)",
+          "details": "Free inference via Groq with rate limits",
+          "url": "https://groq.com",
+          "type": "free_tier"
+        }
+      ],
+      "strengths": ["Free & Open", "1M Context", "Multimodal"],
+      "tags": ["100% Free", "Open Source", "Flagship"],
+      "api_url": "https://llama.meta.com",
+      "released": "2025-04"
+    },
+    {
+      "id": "llama-4-scout",
+      "name": "Llama 4 Scout",
+      "provider": "Meta",
+      "provider_color": "#0084ff",
+      "tier": "mid",
+      "pricing": { "input": 0.00, "output": 0.00 },
+      "context_window": 10485760,
+      "max_output": 32768,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": true,
+      "free_access": [
+        {
+          "method": "Open Source (Self-Host)",
+          "details": "Completely free — open-weight model with 10M context",
+          "url": "https://llama.meta.com",
+          "type": "open_source"
+        },
+        {
+          "method": "Meta AI",
+          "details": "Free on meta.ai",
+          "url": "https://meta.ai",
+          "type": "free_tier"
+        }
+      ],
+      "strengths": ["10M Context!", "Free", "Open Source"],
+      "tags": ["100% Free", "Open Source", "Largest Context Ever"],
+      "api_url": "https://llama.meta.com",
+      "released": "2025-04"
+    },
+    {
+      "id": "mistral-large",
+      "name": "Mistral Large",
+      "provider": "Mistral",
+      "provider_color": "#ff7000",
+      "tier": "flagship",
+      "pricing": { "input": 2.00, "output": 6.00 },
+      "context_window": 131072,
+      "max_output": 16384,
+      "vision": false,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": false,
+      "free_access": [
+        {
+          "method": "Le Chat Free",
+          "details": "Free access to Mistral models on chat.mistral.ai",
+          "url": "https://chat.mistral.ai",
+          "type": "free_tier"
+        }
+      ],
+      "strengths": ["Multilingual", "Code", "European"],
+      "tags": ["Multilingual", "Code"],
+      "api_url": "https://docs.mistral.ai/getting-started/models/",
+      "released": "2025-11"
+    },
+    {
+      "id": "mistral-small",
+      "name": "Mistral Small",
+      "provider": "Mistral",
+      "provider_color": "#ff7000",
+      "tier": "budget",
+      "pricing": { "input": 0.10, "output": 0.30 },
+      "context_window": 131072,
+      "max_output": 16384,
+      "vision": false,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": true,
+      "free_access": [
+        {
+          "method": "Le Chat Free",
+          "details": "Available free on chat.mistral.ai",
+          "url": "https://chat.mistral.ai",
+          "type": "free_tier"
+        },
+        {
+          "method": "Free API Tier",
+          "details": "Free API access with generous rate limits",
+          "url": "https://console.mistral.ai",
+          "type": "free_tier"
+        }
+      ],
+      "strengths": ["Ultra Cheap API", "Fast", "Efficient"],
+      "tags": ["Cheapest API", "Budget Pick", "Fast"],
+      "api_url": "https://docs.mistral.ai/getting-started/models/",
+      "released": "2025-09"
+    },
+    {
+      "id": "deepseek-v3",
+      "name": "DeepSeek-V3",
+      "provider": "DeepSeek",
+      "provider_color": "#5b6ef7",
+      "tier": "mid",
+      "pricing": { "input": 0.27, "output": 1.10 },
+      "context_window": 131072,
+      "max_output": 16384,
+      "vision": false,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": true,
+      "free_access": [
+        {
+          "method": "DeepSeek Chat",
+          "details": "Free unlimited access on chat.deepseek.com",
+          "url": "https://chat.deepseek.com",
+          "type": "free_tier"
+        },
+        {
+          "method": "Open Source",
+          "details": "Open-weight model — free to self-host",
+          "url": "https://github.com/deepseek-ai",
+          "type": "open_source"
+        }
+      ],
+      "strengths": ["Very Cheap", "Good Quality", "Open Source"],
+      "tags": ["Budget Pick", "Open Source", "Best Value"],
+      "api_url": "https://platform.deepseek.com/docs",
+      "released": "2025-12"
+    },
+    {
+      "id": "deepseek-r1",
+      "name": "DeepSeek-R1",
+      "provider": "DeepSeek",
+      "provider_color": "#5b6ef7",
+      "tier": "flagship",
+      "pricing": { "input": 0.55, "output": 2.19 },
+      "context_window": 131072,
+      "max_output": 16384,
+      "vision": false,
+      "function_calling": false,
+      "streaming": true,
+      "free_tier": true,
+      "free_access": [
+        {
+          "method": "DeepSeek Chat",
+          "details": "Free unlimited access with reasoning on chat.deepseek.com",
+          "url": "https://chat.deepseek.com",
+          "type": "free_tier"
+        },
+        {
+          "method": "Open Source",
+          "details": "Open-weight reasoning model",
+          "url": "https://github.com/deepseek-ai",
+          "type": "open_source"
+        }
+      ],
+      "strengths": ["Reasoning", "Math", "Cheap for Reasoning"],
+      "tags": ["Best Reasoning Value", "Open Source"],
+      "api_url": "https://platform.deepseek.com/docs",
+      "released": "2025-01"
+    },
+    {
+      "id": "grok-3",
+      "name": "Grok-3",
+      "provider": "xAI",
+      "provider_color": "#1da1f2",
+      "tier": "flagship",
+      "pricing": { "input": 3.00, "output": 15.00 },
+      "context_window": 131072,
+      "max_output": 16384,
+      "vision": true,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": false,
+      "free_access": [
+        {
+          "method": "X/Twitter (Limited)",
+          "details": "Limited free access via X for authenticated users",
+          "url": "https://x.com/i/grok",
+          "type": "free_tier"
+        }
+      ],
+      "strengths": ["Real-time Data", "Unfiltered", "Fast"],
+      "tags": ["Real-time", "Flagship"],
+      "api_url": "https://docs.x.ai/docs",
+      "released": "2025-02"
+    },
+    {
+      "id": "grok-3-mini",
+      "name": "Grok-3 Mini",
+      "provider": "xAI",
+      "provider_color": "#1da1f2",
+      "tier": "budget",
+      "pricing": { "input": 0.30, "output": 0.50 },
+      "context_window": 131072,
+      "max_output": 16384,
+      "vision": false,
+      "function_calling": true,
+      "streaming": true,
+      "free_tier": false,
+      "free_access": [
+        {
+          "method": "X/Twitter (Limited)",
+          "details": "Basic free access on X",
+          "url": "https://x.com/i/grok",
+          "type": "free_tier"
+        },
+        {
+          "method": "xAI Free API Credits",
+          "details": "$25/month free API credits for new accounts",
+          "url": "https://console.x.ai",
+          "type": "free_tier"
+        }
+      ],
+      "strengths": ["Very Cheap", "Reasoning", "Fast"],
+      "tags": ["Budget Pick", "Fast"],
+      "api_url": "https://docs.x.ai/docs",
+      "released": "2025-03"
+    }
+  ],
+  "student_deals": [
+    {
+      "id": "github-student-pack",
+      "name": "GitHub Student Developer Pack",
+      "provider": "GitHub / Microsoft",
+      "icon": "🎓",
+      "description": "Free GitHub Copilot Student plan with AI-powered coding (auto-mode). Includes GitHub Pro, cloud credits, and 100+ developer tools.",
+      "ai_models_included": ["GPT-4.1 (auto)", "Claude Haiku 4.5 (auto)", "Gemini models (auto)"],
+      "how_to_get": "Verify student status at education.github.com with .edu email or student ID",
+      "url": "https://education.github.com/pack",
+      "note": "Premium models (Opus, GPT-5.4) require Copilot Pro upgrade ($10/mo)"
+    },
+    {
+      "id": "google-student-offer",
+      "name": "Google Gemini Student Offer",
+      "provider": "Google",
+      "icon": "🎓",
+      "description": "12 months free Gemini Advanced including Gemini 3.1 Pro, Deep Research, NotebookLM Plus, and 2TB cloud storage.",
+      "ai_models_included": ["Gemini 3.1 Pro", "Gemini 3 Flash", "Gemini 3.1 Flash-Lite"],
+      "how_to_get": "Visit gemini.google/students with a verified student (.edu) email",
+      "url": "https://gemini.google/students",
+      "note": "Availability varies by region — check with your student email"
+    },
+    {
+      "id": "chatgpt-edu",
+      "name": "ChatGPT Edu",
+      "provider": "OpenAI",
+      "icon": "🏫",
+      "description": "University-provided access to ChatGPT with advanced models, canvas, and data analysis tools.",
+      "ai_models_included": ["GPT-5.2+", "GPT-4.1"],
+      "how_to_get": "Check with your university IT department — institutional license required",
+      "url": "https://openai.com/chatgpt/education/",
+      "note": "Not available to individual students — your university must enroll"
+    },
+    {
+      "id": "google-ai-studio",
+      "name": "Google AI Studio (Free API)",
+      "provider": "Google",
+      "icon": "🆓",
+      "description": "Free API access to Gemini models with generous rate limits. No credit card needed — perfect for students building projects.",
+      "ai_models_included": ["Gemini 3.1 Pro", "Gemini 3 Flash", "Gemini 3.1 Flash-Lite"],
+      "how_to_get": "Sign in with any Google account at aistudio.google.com",
+      "url": "https://aistudio.google.com",
+      "note": "Free tier has rate limits but is very generous for learning/prototyping"
+    },
+    {
+      "id": "deepseek-free",
+      "name": "DeepSeek Free Chat & API",
+      "provider": "DeepSeek",
+      "icon": "🆓",
+      "description": "Unlimited free chat access plus cheap API. Open-source models you can self-host for zero cost.",
+      "ai_models_included": ["DeepSeek-V3", "DeepSeek-R1"],
+      "how_to_get": "Visit chat.deepseek.com — no verification needed",
+      "url": "https://chat.deepseek.com",
+      "note": "Best free option for reasoning tasks (R1) — open-source!"
+    },
+    {
+      "id": "meta-llama-free",
+      "name": "Meta Llama 4 (100% Free & Open)",
+      "provider": "Meta",
+      "icon": "🆓",
+      "description": "Completely free, open-weight AI models. Use on meta.ai for free or download & self-host. No API costs ever.",
+      "ai_models_included": ["Llama 4 Maverick", "Llama 4 Scout (10M context!)"],
+      "how_to_get": "Use free on meta.ai or download from llama.meta.com — also free on Groq",
+      "url": "https://llama.meta.com",
+      "note": "Llama 4 Scout has 10M token context — largest of any model!"
+    }
+  ]
+}

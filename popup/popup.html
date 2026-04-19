@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreeAI Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-left">
+      <div class="logo">
+        <span class="logo-icon">🔍</span>
+        <h1 class="logo-text">Free<span class="logo-highlight">AI</span> Finder</h1>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="live-indicator" id="liveIndicator" title="Live pricing updates">
+        <span class="live-dot"></span>
+        <span class="live-text">LIVE</span>
+      </div>
+      <button class="refresh-btn" id="refreshBtn" title="Refresh prices now">⟳</button>
+    </div>
+  </header>
+
+  <!-- Live Status Bar -->
+  <div class="status-bar" id="statusBar">
+    <span class="status-text" id="statusText">Loading live prices...</span>
+    <span class="status-count" id="statusCount"></span>
+  </div>
+
+  <!-- Navigation Tabs -->
+  <nav class="tabs" id="mainTabs">
+    <button class="tab active" data-tab="models">
+      <span class="tab-icon">📊</span>
+      <span>Models</span>
+    </button>
+    <button class="tab" data-tab="free">
+      <span class="tab-icon">🎓</span>
+      <span>Free & Student</span>
+    </button>
+    <button class="tab" data-tab="calculator">
+      <span class="tab-icon">🧮</span>
+      <span>Calculator</span>
+    </button>
+  </nav>
+
+  <!-- Models Tab -->
+  <div class="tab-content active" id="tab-models">
+    <!-- Search -->
+    <div class="search-container">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Search models, providers..." autocomplete="off">
+        <button class="clear-btn" id="clearSearch" title="Clear search">✕</button>
+      </div>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters-section">
+      <div class="provider-chips" id="providerChips">
+        <button class="chip active" data-provider="all">All</button>
+      </div>
+      <div class="sort-row">
+        <div class="sort-group">
+          <label>Sort:</label>
+          <select id="sortSelect">
+            <option value="cheapest_input">Cheapest Input</option>
+            <option value="cheapest_output">Cheapest Output</option>
+            <option value="cheapest_total">Cheapest Total</option>
+            <option value="largest_context">Largest Context</option>
+            <option value="name_asc">Name A-Z</option>
+            <option value="newest">Newest First</option>
+          </select>
+        </div>
+        <div class="tier-group">
+          <label>Tier:</label>
+          <select id="tierSelect">
+            <option value="all">All Tiers</option>
+            <option value="flagship">⭐ Flagship</option>
+            <option value="mid">🔶 Mid-Range</option>
+            <option value="budget">💚 Budget</option>
+          </select>
+        </div>
+        <div class="free-toggle">
+          <label class="toggle-label">
+            <input type="checkbox" id="freeOnlyToggle">
+            <span class="toggle-slider"></span>
+            <span class="toggle-text">Free</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Results count -->
+    <div class="results-bar">
+      <span id="resultsCount">Loading...</span>
+    </div>
+
+    <!-- Model Cards -->
+    <div class="cards-container" id="cardsContainer">
+      <div class="loading-state">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">Fetching live prices...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Free & Student Tab -->
+  <div class="tab-content" id="tab-free">
+    <div class="free-section">
+      <div class="section-header">
+        <h2 class="section-title">🎓 Student Deals</h2>
+        <p class="section-subtitle">Get premium AI access for free with your student email</p>
+      </div>
+      <div class="deals-container" id="studentDeals"></div>
+    </div>
+
+    <div class="free-section">
+      <div class="section-header">
+        <h2 class="section-title">🆓 Free Models (Live)</h2>
+        <p class="section-subtitle">Models with $0 pricing — use right now!</p>
+      </div>
+      <div class="free-models-container" id="freeModels"></div>
+    </div>
+  </div>
+
+  <!-- Calculator Tab -->
+  <div class="tab-content" id="tab-calculator">
+    <div class="calculator-section">
+      <div class="section-header">
+        <h2 class="section-title">🧮 Cost Calculator</h2>
+        <p class="section-subtitle">Estimate monthly costs with live prices</p>
+      </div>
+
+      <div class="calc-inputs">
+        <div class="calc-field">
+          <label>Input Tokens / Month</label>
+          <div class="input-with-unit">
+            <input type="number" id="calcInput" value="1000000" min="0" step="100000">
+            <span class="unit">tokens</span>
+          </div>
+          <div class="preset-btns">
+            <button class="preset" data-value="100000" data-target="calcInput">100K</button>
+            <button class="preset" data-value="500000" data-target="calcInput">500K</button>
+            <button class="preset active" data-value="1000000" data-target="calcInput">1M</button>
+            <button class="preset" data-value="10000000" data-target="calcInput">10M</button>
+            <button class="preset" data-value="100000000" data-target="calcInput">100M</button>
+          </div>
+        </div>
+        <div class="calc-field">
+          <label>Output Tokens / Month</label>
+          <div class="input-with-unit">
+            <input type="number" id="calcOutput" value="500000" min="0" step="100000">
+            <span class="unit">tokens</span>
+          </div>
+          <div class="preset-btns">
+            <button class="preset" data-value="50000" data-target="calcOutput">50K</button>
+            <button class="preset" data-value="250000" data-target="calcOutput">250K</button>
+            <button class="preset active" data-value="500000" data-target="calcOutput">500K</button>
+            <button class="preset" data-value="5000000" data-target="calcOutput">5M</button>
+            <button class="preset" data-value="50000000" data-target="calcOutput">50M</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-results" id="calcResults"></div>
+    </div>
+  </div>
+
+  <!-- Model Detail Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modelModal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
